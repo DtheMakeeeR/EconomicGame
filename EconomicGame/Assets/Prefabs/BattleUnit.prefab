@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &11000
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 11001}
+  - component: {fileID: 11002}
+  - component: {fileID: 11003}
+  m_Layer: 0
+  m_Name: BattleUnit
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &11001
+Transform:
+  m_GameObject: {fileID: 11000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 10061}
+  - {fileID: 10071}
+  m_Father: {fileID: 0}
+--- !u!114 &11002
+MonoBehaviour:
+  m_GameObject: {fileID: 11000}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 1db0b367a77c4212874b485726197173, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  data: {fileID: 11400000, guid: fa544279a38f46dab755b233d474c552, type: 2}
+  team: 0
+  visual: {fileID: 10072}
+--- !u!114 &11003
+MonoBehaviour:
+  m_GameObject: {fileID: 11000}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 4f479fd17d0e440898b4d759e45c4444, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  shadow: {fileID: 10062}
+--- !u!1 &10060
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 10061}
+  - component: {fileID: 10062}
+  m_Layer: 0
+  m_Name: Foot Shadow
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &10061
+Transform:
+  m_GameObject: {fileID: 10060}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -1.555862, z: 0}
+  m_LocalScale: {x: 0.772414, y: 0.216276, z: 1}
+  m_Children: []
+  m_Father: {fileID: 11001}
+--- !u!212 &10062
+SpriteRenderer:
+  m_GameObject: {fileID: 10060}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 2100000, guid: 7e3c97d0a244410cb8300d1d1b9492ad, type: 2}
+  m_SortingLayerID: 0
+  m_SortingOrder: 2
+  m_Sprite: {fileID: 21300006, guid: af8ce4d347ff4762891059b944a6dbfe, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_WasSpriteAssigned: 1
+--- !u!1 &10070
+GameObject:
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 10071}
+  - component: {fileID: 10072}
+  m_Layer: 0
+  m_Name: Visual
+  m_TagString: Untagged
+  m_IsActive: 1
+--- !u!4 &10071
+Transform:
+  m_GameObject: {fileID: 10070}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.297931, z: 0}
+  m_LocalScale: {x: 0.549517, y: 0.549517, z: 1}
+  m_Children: []
+  m_Father: {fileID: 11001}
+--- !u!212 &10072
+SpriteRenderer:
+  m_GameObject: {fileID: 10070}
+  m_Enabled: 1
+  m_Materials:
+  - {fileID: 2100000, guid: 4ca12c1edebd42fa918a940eb36c8282, type: 2}
+  m_SortingLayerID: 0
+  m_SortingOrder: 5
+  m_Sprite: {fileID: 21300004, guid: 3771d90242714a219f68da027749ef91, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_WasSpriteAssigned: 1

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: 5d19b382f1c84484965433e0c957f380, type: 3}
+  m_Name: BogatyrSwordsman
+  m_EditorClassIdentifier:
+  displayName: "Богатырь-мечник"
+  sprite: {fileID: 21300004, guid: 3771d90242714a219f68da027749ef91, type: 3}
+  visualScale: 0.549517
+  visualOffset: {x: 0, y: 0.297931}
+  baseStats:
+    MaxHealth: 300
+    Damage: 35
+    DamageType: 0
+    AttackSpeed: 0.8
+    AttackRange: 1
+    MoveSpeed: 2
+    CriticalChance: 10
+    CriticalMultiplier: 1.5
+    PhysicalArmor: 40
+    MagicArmor: 15
